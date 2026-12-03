@@ -2,7 +2,7 @@
   "isPreviousBusinessDay": true,
   "dataLagBusinessDays": 0,
   "isStale": false,
-  "lastAttemptAt": "2026-12-03T22:02:10.761368+00:00",
+  "lastAttemptAt": "2026-12-03T22:07:42.884429+00:00",
   "lastAttemptStatus": "waiting",
   "lastSuccessfulAt": "2026-12-03T11:33:45.852158+00:00",
   "dataAsOf": "20261203",
