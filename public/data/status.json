@@ -1,25 +1,34 @@
 {
-  "isPreviousBusinessDay": false,
+  "isPreviousBusinessDay": true,
   "dataLagBusinessDays": 0,
   "isStale": false,
-  "lastAttemptAt": "2026-12-04T11:40:02.569554+00:00",
-  "lastAttemptStatus": "waiting",
+  "lastAttemptAt": "2026-12-04T16:00:03.722507+00:00",
+  "lastAttemptStatus": "failed",
   "lastSuccessfulAt": "2026-12-04T11:14:26.552086+00:00",
   "dataAsOf": "20261204",
-  "message": "JPX公式データ公開待ち（最新掲載 20261203）",
-  "failureReasons": [],
+  "message": "日次更新に失敗したため、前回正常データを表示しています。",
+  "failureReasons": [
+    "no_date_regression"
+  ],
   "qualityDetails": {
     "official_price_date": "20261203",
     "sector_price_date": "2026-12-03",
-    "effective_price_date": "20261204",
+    "effective_price_date": "20261203",
     "price_coverage": 4204,
     "history_ready": 4049,
     "earnings_coverage": "30/30",
     "rights_coverage": "30/30",
     "disclosure_coverage": "30/30",
     "jpx_rights_rows": 40,
-    "quotes_complete": true,
-    "previous_price_date": "20261203"
+    "quotes_complete": false,
+    "previous_price_date": "20261204",
+    "command": [
+      "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
+      "scripts/generate-static-data.py"
+    ],
+    "exit_code": 1,
+    "error_log_tail": "Traceback (most recent call last):\n  File \"/home/runner/work/SwingScout/SwingScout/scripts/generate-static-data.py\", line 333, in <module>\n    main()\n  File \"/home/runner/work/SwingScout/SwingScout/scripts/generate-static-data.py\", line 285, in main\n    raise RuntimeError(result[\"message\"])\nRuntimeError: 価格品質条件を満たさないため、前回正常データを維持します。\n",
+    "source_urls": []
   },
-  "failureStage": null
+  "failureStage": "quality_gate"
 }
