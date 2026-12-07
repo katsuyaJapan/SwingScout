@@ -2,9 +2,9 @@
   "isPreviousBusinessDay": true,
   "dataLagBusinessDays": 0,
   "isStale": false,
-  "lastAttemptAt": "2026-12-07T21:54:11.908615+00:00",
+  "lastAttemptAt": "2026-12-07T22:53:49.585937+00:00",
   "lastAttemptStatus": "success",
-  "lastSuccessfulAt": "2026-12-07T21:54:11.908615+00:00",
+  "lastSuccessfulAt": "2026-12-07T22:53:49.585937+00:00",
   "dataAsOf": "20261207",
   "message": "更新成功（前営業日データ）",
   "failureReasons": [],
@@ -19,6 +19,6 @@
     "disclosure_coverage": "30/30",
     "jpx_rights_rows": 35,
     "quotes_complete": true,
-    "previous_price_date": "20261204"
+    "previous_price_date": "20261207"
   }
 }
