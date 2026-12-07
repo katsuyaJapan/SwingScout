@@ -22,10 +22,10 @@
     "earnings_coverage": "30/30",
     "rights_coverage": "30/30",
     "disclosure_coverage": "30/30",
-    "jpx_rights_rows": 40,
+    "jpx_rights_rows": 35,
     "quotes_complete": false,
     "previous_price_date": "20261204"
   },
-  "generated_at": "2026-12-07T03:48:15.386249+00:00",
+  "generated_at": "2026-12-07T20:49:15.530936+00:00",
   "selection_quality_passed": true
 }
