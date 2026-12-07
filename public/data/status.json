@@ -1,24 +1,24 @@
 {
-  "isPreviousBusinessDay": false,
-  "dataLagBusinessDays": 1,
-  "isStale": true,
-  "lastAttemptAt": "2026-12-07T20:49:15.530936+00:00",
+  "isPreviousBusinessDay": true,
+  "dataLagBusinessDays": 0,
+  "isStale": false,
+  "lastAttemptAt": "2026-12-07T21:54:11.908615+00:00",
   "lastAttemptStatus": "success",
-  "lastSuccessfulAt": "2026-12-07T20:49:15.530936+00:00",
-  "dataAsOf": "20261204",
-  "message": "日次更新成功",
+  "lastSuccessfulAt": "2026-12-07T21:54:11.908615+00:00",
+  "dataAsOf": "20261207",
+  "message": "更新成功（前営業日データ）",
   "failureReasons": [],
   "qualityDetails": {
     "official_price_date": "20261204",
     "sector_price_date": "2026-12-04",
-    "effective_price_date": "20261204",
+    "effective_price_date": "20261207",
     "price_coverage": 4209,
     "history_ready": 4053,
     "earnings_coverage": "30/30",
     "rights_coverage": "30/30",
     "disclosure_coverage": "30/30",
     "jpx_rights_rows": 35,
-    "quotes_complete": false,
+    "quotes_complete": true,
     "previous_price_date": "20261204"
   }
 }
