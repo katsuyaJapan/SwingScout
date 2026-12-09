@@ -2,11 +2,11 @@
   "isPreviousBusinessDay": false,
   "dataLagBusinessDays": 0,
   "isStale": false,
-  "lastAttemptAt": "2026-12-09T07:02:16.784231+00:00",
-  "lastAttemptStatus": "success",
+  "lastAttemptAt": "2026-12-09T07:34:06.004036+00:00",
+  "lastAttemptStatus": "waiting",
   "lastSuccessfulAt": "2026-12-09T07:02:16.784231+00:00",
   "dataAsOf": "20261209",
-  "message": "日次更新成功",
+  "message": "JPX公式データ公開待ち（最新掲載 20261208）",
   "failureReasons": [],
   "qualityDetails": {
     "official_price_date": "20261208",
@@ -20,5 +20,6 @@
     "jpx_rights_rows": 21,
     "quotes_complete": true,
     "previous_price_date": "20261208"
-  }
+  },
+  "failureStage": null
 }
