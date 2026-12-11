@@ -2,12 +2,15 @@
   "isPreviousBusinessDay": true,
   "dataLagBusinessDays": 0,
   "isStale": false,
-  "lastAttemptAt": "2026-12-11T00:06:42.597700+00:00",
-  "lastAttemptStatus": "success",
-  "lastSuccessfulAt": "2026-12-11T00:06:42.597700+00:00",
+  "lastAttemptAt": "2026-12-11T01:34:13.332937+00:00",
+  "lastAttemptStatus": "partial",
+  "lastSuccessfulAt": "2026-12-11T01:34:13.332937+00:00",
   "dataAsOf": "20261210",
-  "message": "更新成功（前営業日データ）",
-  "failureReasons": [],
+  "message": "価格・出口判定を更新しました。補助情報未確認銘柄は候補から除外しています。",
+  "failureReasons": [
+    "rights_coverage",
+    "disclosure_coverage"
+  ],
   "qualityDetails": {
     "official_price_date": "20261210",
     "sector_price_date": "2026-12-10",
@@ -15,10 +18,10 @@
     "price_coverage": 4201,
     "history_ready": 4045,
     "earnings_coverage": "30/30",
-    "rights_coverage": "30/30",
-    "disclosure_coverage": "30/30",
+    "rights_coverage": "0/30",
+    "disclosure_coverage": "0/30",
     "jpx_rights_rows": 34,
     "quotes_complete": false,
-    "previous_price_date": "20261209"
+    "previous_price_date": "20261210"
   }
 }
