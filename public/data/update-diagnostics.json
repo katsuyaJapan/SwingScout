@@ -16,16 +16,16 @@
   "quality_details": {
     "official_price_date": "20261210",
     "sector_price_date": "2026-12-10",
-    "effective_price_date": "20261210",
+    "effective_price_date": "20261211",
     "price_coverage": 4201,
     "history_ready": 4045,
     "earnings_coverage": "30/30",
     "rights_coverage": "30/30",
     "disclosure_coverage": "30/30",
-    "jpx_rights_rows": 34,
-    "quotes_complete": false,
+    "jpx_rights_rows": 29,
+    "quotes_complete": true,
     "previous_price_date": "20261210"
   },
-  "generated_at": "2026-12-11T02:38:14.413954+00:00",
+  "generated_at": "2026-12-12T00:31:15.628781+00:00",
   "selection_quality_passed": true
 }
