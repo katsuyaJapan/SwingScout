@@ -1,25 +1,27 @@
 {
-  "isPreviousBusinessDay": false,
+  "isPreviousBusinessDay": true,
   "dataLagBusinessDays": 0,
   "isStale": false,
-  "lastAttemptAt": "2026-12-14T10:58:57.989300+00:00",
-  "lastAttemptStatus": "waiting",
-  "lastSuccessfulAt": "2026-12-14T10:11:40.500809+00:00",
+  "lastAttemptAt": "2026-12-15T03:37:17.903225+00:00",
+  "lastAttemptStatus": "partial",
+  "lastSuccessfulAt": "2026-12-15T03:37:17.903225+00:00",
   "dataAsOf": "20261214",
-  "message": "JPX公式データ公開待ち（最新掲載 20261211）",
-  "failureReasons": [],
+  "message": "価格・出口判定を更新しました。補助情報未確認銘柄は候補から除外しています。",
+  "failureReasons": [
+    "rights_coverage",
+    "disclosure_coverage"
+  ],
   "qualityDetails": {
-    "official_price_date": "20261211",
-    "sector_price_date": "2026-12-11",
+    "official_price_date": "20261214",
+    "sector_price_date": "2026-12-14",
     "effective_price_date": "20261214",
-    "price_coverage": 4224,
+    "price_coverage": 4228,
     "history_ready": 4054,
-    "earnings_coverage": "7/7",
-    "rights_coverage": "7/7",
-    "disclosure_coverage": "7/7",
+    "earnings_coverage": "30/30",
+    "rights_coverage": "0/30",
+    "disclosure_coverage": "0/30",
     "jpx_rights_rows": 28,
-    "quotes_complete": true,
-    "previous_price_date": "20261211"
-  },
-  "failureStage": null
+    "quotes_complete": false,
+    "previous_price_date": "20261214"
+  }
 }
