@@ -2,7 +2,7 @@
   "version": 22,
   "asOf": "20261215",
   "officialAsOf": "20261215",
-  "generatedAt": "2026-12-16T03:44:53.466594+00:00",
+  "generatedAt": "2026-12-16T04:21:57.534794+00:00",
   "cached": false,
   "priceStatus": "JPX_CONFIRMED",
   "status": "READY",
@@ -12703,7 +12703,7 @@
     "provisionalTotal": 30,
     "fundamental": "任意・未確認",
     "earningsDate": "決算判定 22/30（外部ページ取得 30/30）",
-    "rightsDate": "権利判定 JPX 27件・Yahoo照合 30/30・TDnet確認 30/30",
+    "rightsDate": "権利判定 JPX 728件・Yahoo照合 30/30・TDnet確認 30/30",
     "tdnet": "基準日・株主優待変更の直近開示を確認"
   },
   "sources": [
