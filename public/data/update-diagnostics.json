@@ -1,6 +1,9 @@
 {
-  "failure_stage": null,
-  "failure_reasons": [],
+  "generated_at": "2026-12-17T15:07:20.264003+00:00",
+  "failure_stage": "quality_gate",
+  "failure_reasons": [
+    "no_date_regression"
+  ],
   "checks": {
     "snapshot_failures": true,
     "sector_date": true,
@@ -11,21 +14,27 @@
     "jpx_rights": true,
     "rights_coverage": true,
     "disclosure_coverage": true,
-    "no_date_regression": true
+    "no_date_regression": false
   },
   "quality_details": {
     "official_price_date": "20261216",
     "sector_price_date": "2026-12-16",
-    "effective_price_date": "20261217",
+    "effective_price_date": "20261216",
     "price_coverage": 4212,
     "history_ready": 4048,
     "earnings_coverage": "12/12",
     "rights_coverage": "12/12",
     "disclosure_coverage": "12/12",
     "jpx_rights_rows": 729,
-    "quotes_complete": true,
-    "previous_price_date": "20261216"
+    "quotes_complete": false,
+    "previous_price_date": "20261217",
+    "command": [
+      "/opt/hostedtoolcache/Python/3.12.16/x64/bin/python",
+      "scripts/generate-static-data.py"
+    ],
+    "exit_code": 1,
+    "error_log_tail": "Traceback (most recent call last):\n  File \"/home/runner/work/SwingScout/SwingScout/scripts/generate-static-data.py\", line 333, in <module>\n    main()\n  File \"/home/runner/work/SwingScout/SwingScout/scripts/generate-static-data.py\", line 285, in main\n    raise RuntimeError(result[\"message\"])\nRuntimeError: 価格品質条件を満たさないため、前回正常データを維持します。\n",
+    "source_urls": []
   },
-  "generated_at": "2026-12-17T14:23:02.486369+00:00",
-  "selection_quality_passed": true
+  "selection_quality_passed": false
 }
