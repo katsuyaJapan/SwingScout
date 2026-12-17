@@ -1,25 +1,24 @@
 {
-  "isPreviousBusinessDay": true,
+  "isPreviousBusinessDay": false,
   "dataLagBusinessDays": 0,
   "isStale": false,
-  "lastAttemptAt": "2026-12-17T03:32:03.636115+00:00",
-  "lastAttemptStatus": "waiting",
-  "lastSuccessfulAt": "2026-12-17T02:45:09.017277+00:00",
-  "dataAsOf": "20261216",
-  "message": "JPX公式データ公開待ち（最新掲載 20261216）",
+  "lastAttemptAt": "2026-12-17T14:23:02.486369+00:00",
+  "lastAttemptStatus": "success",
+  "lastSuccessfulAt": "2026-12-17T14:23:02.486369+00:00",
+  "dataAsOf": "20261217",
+  "message": "日次更新成功",
   "failureReasons": [],
   "qualityDetails": {
     "official_price_date": "20261216",
     "sector_price_date": "2026-12-16",
-    "effective_price_date": "20261216",
+    "effective_price_date": "20261217",
     "price_coverage": 4212,
     "history_ready": 4048,
     "earnings_coverage": "12/12",
-    "rights_coverage": "0/12",
-    "disclosure_coverage": "0/12",
-    "jpx_rights_rows": 728,
-    "quotes_complete": false,
-    "previous_price_date": "20261215"
-  },
-  "failureStage": null
+    "rights_coverage": "12/12",
+    "disclosure_coverage": "12/12",
+    "jpx_rights_rows": 729,
+    "quotes_complete": true,
+    "previous_price_date": "20261216"
+  }
 }
