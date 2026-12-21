@@ -1,12 +1,12 @@
 {
-  "isPreviousBusinessDay": true,
-  "dataLagBusinessDays": 0,
-  "isStale": false,
-  "lastAttemptAt": "2026-12-21T02:39:28.260871+00:00",
-  "lastAttemptStatus": "waiting",
-  "lastSuccessfulAt": "2026-12-21T01:33:07.526764+00:00",
+  "isPreviousBusinessDay": false,
+  "dataLagBusinessDays": 1,
+  "isStale": true,
+  "lastAttemptAt": "2026-12-21T16:54:41.610515+00:00",
+  "lastAttemptStatus": "success",
+  "lastSuccessfulAt": "2026-12-21T16:54:41.610515+00:00",
   "dataAsOf": "20261218",
-  "message": "JPX公式データ公開待ち（最新掲載 20261218）",
+  "message": "日次更新成功",
   "failureReasons": [],
   "qualityDetails": {
     "official_price_date": "20261218",
@@ -14,12 +14,11 @@
     "effective_price_date": "20261218",
     "price_coverage": 4235,
     "history_ready": 4046,
-    "earnings_coverage": "0/30",
-    "rights_coverage": "0/30",
-    "disclosure_coverage": "0/30",
-    "jpx_rights_rows": 729,
+    "earnings_coverage": "30/30",
+    "rights_coverage": "30/30",
+    "disclosure_coverage": "30/30",
+    "jpx_rights_rows": 721,
     "quotes_complete": false,
     "previous_price_date": "20261218"
-  },
-  "failureStage": null
+  }
 }
