@@ -1,6 +1,9 @@
 {
-  "failure_stage": null,
-  "failure_reasons": [],
+  "failure_stage": "quality_gate",
+  "failure_reasons": [
+    "rights_coverage",
+    "disclosure_coverage"
+  ],
   "checks": {
     "snapshot_failures": true,
     "sector_date": true,
@@ -9,23 +12,23 @@
     "price_date": true,
     "earnings_coverage": true,
     "jpx_rights": true,
-    "rights_coverage": true,
-    "disclosure_coverage": true,
+    "rights_coverage": false,
+    "disclosure_coverage": false,
     "no_date_regression": true
   },
   "quality_details": {
-    "official_price_date": "20261221",
-    "sector_price_date": "2026-12-21",
-    "effective_price_date": "20261221",
-    "price_coverage": 4245,
-    "history_ready": 4058,
+    "official_price_date": "20261222",
+    "sector_price_date": "2026-12-22",
+    "effective_price_date": "20261222",
+    "price_coverage": 4233,
+    "history_ready": 4050,
     "earnings_coverage": "30/30",
-    "rights_coverage": "30/30",
-    "disclosure_coverage": "30/30",
+    "rights_coverage": "16/30",
+    "disclosure_coverage": "8/30",
     "jpx_rights_rows": 723,
     "quotes_complete": false,
     "previous_price_date": "20261221"
   },
-  "generated_at": "2026-12-22T16:46:02.363146+00:00",
-  "selection_quality_passed": true
+  "generated_at": "2026-12-23T02:50:22.712872+00:00",
+  "selection_quality_passed": false
 }
