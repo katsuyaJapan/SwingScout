@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T15:49:47.713017+00:00",
+  "generated_at": "2026-12-23T16:37:39.049246+00:00",
   "failure_stage": "quality_gate",
   "failure_reasons": [
     "no_date_regression"
