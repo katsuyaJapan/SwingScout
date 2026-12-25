@@ -1,7 +1,10 @@
 {
-  "generated_at": "2026-12-25T15:44:38.096161+00:00",
+  "generated_at": "2026-12-25T16:35:40.083302+00:00",
   "failure_stage": "quality_gate",
   "failure_reasons": [
+    "earnings_coverage",
+    "rights_coverage",
+    "disclosure_coverage",
     "no_date_regression"
   ],
   "checks": {
@@ -10,10 +13,10 @@
     "price_coverage": true,
     "history_ready": true,
     "price_date": true,
-    "earnings_coverage": true,
+    "earnings_coverage": false,
     "jpx_rights": true,
-    "rights_coverage": true,
-    "disclosure_coverage": true,
+    "rights_coverage": false,
+    "disclosure_coverage": false,
     "no_date_regression": false
   },
   "quality_details": {
@@ -22,9 +25,9 @@
     "effective_price_date": "20261224",
     "price_coverage": 4243,
     "history_ready": 4056,
-    "earnings_coverage": "30/30",
-    "rights_coverage": "30/30",
-    "disclosure_coverage": "30/30",
+    "earnings_coverage": "0/30",
+    "rights_coverage": "0/30",
+    "disclosure_coverage": "0/30",
     "jpx_rights_rows": 782,
     "quotes_complete": false,
     "previous_price_date": "20261225",
