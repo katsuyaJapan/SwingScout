@@ -14,11 +14,11 @@
     "no_date_regression": true
   },
   "quality_details": {
-    "official_price_date": "20261228",
-    "sector_price_date": "2026-12-28",
-    "effective_price_date": "20261228",
-    "price_coverage": 4252,
-    "history_ready": 4066,
+    "official_price_date": "20261229",
+    "sector_price_date": "2026-12-29",
+    "effective_price_date": "20261229",
+    "price_coverage": 4242,
+    "history_ready": 4055,
     "earnings_coverage": "30/30",
     "rights_coverage": "30/30",
     "disclosure_coverage": "30/30",
@@ -26,6 +26,6 @@
     "quotes_complete": false,
     "previous_price_date": "20261228"
   },
-  "generated_at": "2026-12-29T17:15:22.504584+00:00",
+  "generated_at": "2026-12-30T02:59:25.858706+00:00",
   "selection_quality_passed": true
 }
